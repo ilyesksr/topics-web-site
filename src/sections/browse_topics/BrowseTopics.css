@@ -1,0 +1,25 @@
+.topic-title{
+    color: var(--p-color) !important;
+    font-weight: 400;
+    font-size: var(--p-font-size);
+    text-transform: capitalize;
+    margin-right: 1rem;
+}
+
+.topic-title:hover{
+    color: var(--primary-color) !important;
+    border-radius: 0%;
+}
+
+.topic-title.active{
+    background-color: white !important;
+    color: var(--primary-color) !important;
+    border-radius: 0%;
+    border-bottom: 2px solid var(--primary-color) !important;
+}
+
+.tab-content {
+    height: auto;   /* let it grow naturally */
+    min-height: 350px; /* optional: keep a baseline */
+    padding: 0 5rem;
+}

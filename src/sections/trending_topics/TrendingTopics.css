@@ -1,0 +1,10 @@
+.trending-topics{
+    background-color: aliceblue;
+    max-height: 600px;
+}
+
+@media (max-width: 767px) {
+    .trending-topics{
+    max-height: 900px;
+}
+}

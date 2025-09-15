@@ -1,0 +1,30 @@
+h4{
+    color: var(--primary-color) !important;
+}
+
+/* selecte all a under an h4*/
+.link{
+display: block;
+color: var(--secondary-color) !important;
+text-decoration: none;
+}
+
+.secondary-text{
+    display: block;
+}
+
+.dropdown button{
+    background: var(--secondary-color) !important;
+    border: none !important;
+}
+
+.contact-text{
+    display: block;
+    color: var(--p-color) !important;
+}
+
+.dev-name{
+    color: var(--primary-color) !important;
+    text-decoration: none;
+    cursor: pointer;
+}

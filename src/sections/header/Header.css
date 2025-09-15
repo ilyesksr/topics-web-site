@@ -1,0 +1,59 @@
+.navbar{
+    background: transparent;
+    position: absolute;
+    z-index: 10;
+    width: 100%;
+}
+
+.nav-link{
+    color: white;
+}
+
+.nav-link:hover{
+    color: var(--primary-color);
+}
+
+.nav-link.active{
+    color: var(--primary-color) !important;
+}
+
+.navbar-brand{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.dropdown-menu a{
+    color: var(--p-color);
+}
+
+.dropdown-menu a:hover{
+    color: var(--primary-color);
+}
+
+.profile-btn {
+    color: var(--primary-color);
+  width: 40px;      /* equal width & height */
+  height: 40px;
+  border-radius: 50% !important; /* force full round */
+  padding: 0;       /* reset Bootstrap button padding */
+  font-size: 1.2rem; /* adjust icon size */
+}
+
+/* Open dropdown on hover */
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; /* keep it attached to parent */
+}
+
+
+
+/*
+make header background solid on small screens
+*/
+
+/* Solid when smaller than md (Bootstrap breakpoint 768px) */
+@media (max-width: 767.98px) {
+  .navbar {
+    background-image: linear-gradient(15deg, #519AA6 0%, #80d0c7 100%);
+  }
+}

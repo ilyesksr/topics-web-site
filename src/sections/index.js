@@ -1,0 +1,10 @@
+export {default as Header} from './header/Header.jsx';
+export {default as Discover} from './discover/Discover.jsx';
+export {default as BrowseTopics} from './browse_topics/BrowseTopics.jsx';
+export {default as SliderSteps} from './slider_steps/SliderSteps.jsx';
+export {default as AskedQuestions} from './questions/Questions.jsx';
+export {default as Contact} from './contact/Contact.jsx';
+export {default as Footer} from './footer/Footer.jsx';
+export {default as PopularTopics} from './popular_topics/PopularTopics.jsx';
+export {default as TrendingTopics} from './trending_topics/TrendingTopics.jsx';
+export {default as ContactForm} from './contact_form/ContactForm.jsx';

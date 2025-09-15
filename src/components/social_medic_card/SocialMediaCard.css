@@ -1,0 +1,11 @@
+
+.cards-container .card {
+  height: 100%;
+}
+
+.card-footer{
+    border: none;
+    background: white;
+    margin-bottom: 10px;
+    font-size: var(--btn-font-size);
+}

@@ -1,0 +1,19 @@
+.page-link{
+    color: var(--p-color);
+    font-size: 1.1rem;
+    border: none !important;
+    margin: 0px 5px !important;
+}
+
+.page-item.active .page-link{
+    color: white;
+    background-color: var(--secondary-color);
+     border-radius: 10px;
+}
+
+.page-link:hover{
+    color: white;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+}
+

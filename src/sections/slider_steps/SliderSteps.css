@@ -1,0 +1,104 @@
+.timeline-section {
+  position: relative;
+  min-height: 700px;
+  background: url('../../assets/images/businesswoman-using-tablet-analysis.jpg') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+}
+
+.section-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.timeline-container {
+  position: relative;
+  z-index: 2;
+  padding: 2rem;
+  width: 80%;
+  margin: auto;
+}
+
+.vertical-scrollable-timeline {
+  position: relative;
+  list-style: none;
+  padding-left: 160px;
+}
+
+.vertical-scrollable-timeline .list-progress {
+  position: absolute;
+  left: 52px;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.vertical-scrollable-timeline .list-progress .inner {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #00b0ff;
+  transition: height 0.3s ease;
+}
+
+.vertical-scrollable-timeline li {
+  position: relative;
+  padding: 20px 0 40px;
+}
+
+.icon-holder {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-holder svg {
+  color: white;
+  width: 24px;
+  height: 24px;
+}
+
+li.active .icon-holder {
+  background: #00b0ff;
+}
+
+.vertical-scrollable-timeline {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0;
+  height: 550px; 
+  overflow-y: auto;  /* FIX: must be auto so scrolling works */
+  padding-left: 160px; /* space for icons + line */
+}
+
+/* Increase spacing between line/icons and text */
+.step-content {
+  margin-left: 200px;  /* was 150px, now more space */
+}
+
+.vertical-scrollable-timeline li {
+  position: relative;
+  padding: 20px 20px 60px 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scroll if you use mouse wheel */
+.vertical-scrollable-timeline::-webkit-scrollbar {
+  width: 6px;
+}
+.vertical-scrollable-timeline::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 4px;
+}

@@ -1,0 +1,12 @@
+.accordion-button{
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--primary-color) !important;
+    background-color: white !important;
+    box-shadow: none !important;
+    background: #E7F1FF !important;
+    border-radius: 30px !important;
+}

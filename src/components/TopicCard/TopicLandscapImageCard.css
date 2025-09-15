@@ -1,0 +1,20 @@
+
+.card{
+    max-width: 700px;
+}
+
+.topic-count{
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+    border-radius: 5px;
+    padding: 1px 8px;
+}
+
+.custom-image {
+    display: block;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    margin-top: 35px;
+}

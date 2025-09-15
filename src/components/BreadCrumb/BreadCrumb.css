@@ -1,0 +1,15 @@
+.site-header{
+    background-image: linear-gradient(15deg, #13547a 0%, #80d0c7 100%);
+    
+}
+
+.breadcrumb-item{
+    color: white !important;
+    text-decoration: none !important;
+}
+
+.breadcrumb-item a{
+    color: var(--primary-color) !important;
+    text-decoration: none !important;
+}
+
